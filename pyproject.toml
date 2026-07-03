@@ -1,0 +1,11 @@
+[project]
+name = "aws-cell-failover-orchestrator"
+version = "0.1.0"
+description = "Deterministic multi-region AWS cell failover planner"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Dambert Munoz", email = "dmsantillana2705@gmail.com" }]
+license = "MIT"
+
+[tool.unittest]
+start-dir = "tests"
